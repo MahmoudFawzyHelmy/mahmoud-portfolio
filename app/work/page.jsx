@@ -15,43 +15,7 @@ import {
 } from "@/components/ui/tooltip";
 import Link from "next/link";
 import Image from "next/image";
-
-const projects = [
-  {
-    num: "01",
-    category: "Full Stack",
-    title: "BetiFood",
-    description:
-      "A home-cooked meals and food-donation platform serving clients, cooks, delivery partners and administrators.",
-    stack: [
-      { name: "React" },
-      { name: "Redux Toolkit" },
-      { name: "REST APIs" },
-      { name: "Node.js" },
-      { name: "MongoDB" },
-    ],
-    image: "/assets/work/project1.png",
-    live: "https://betifood.vercel.app/",
-    github: "https://github.com/BetiFood/BetiFood-Frontend",
-  },
-  {
-    num: "02",
-    category: "Full Stack",
-    title: "Testly — Online Exam System",
-    description: `Developed exam-related screens and application routing using Angular standalone components.`,
-    stack: [
-      { name: "TypeScript" },
-      { name: "Angular" },
-      { name: "REST APIs" },
-      { name: "Express.js" },
-      { name: "MongoDB" },
-    ],
-    image: "/assets/work/project2.png",
-    live: "https://testly-sand.vercel.app/",
-    github: 'https://github.com/QuizNest/Testly',
-  },
-  
-];
+import projects from "./projects";
 
 export default function Work() {
   const [project, setProject] = useState(projects[0]);
