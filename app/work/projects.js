@@ -57,6 +57,22 @@ const projects = [
     live: "https://coffee-website-three-nu.vercel.app/",
     github: "",
   },
+  {
+    num: "05",
+    category: "Front-end",
+    title: "Movie App",
+    description: `A movies & TV shows platform with search, genre filtering, detail pages, trailers and user reviews, plus an admin dashboard with protected routes for adding, editing and deleting movies. State is managed with Redux Toolkit and forms are validated with Joi.`,
+    stack: [
+      { name: "React.js" },
+      { name: "Redux Toolkit" },
+      { name: "React Router" },
+      { name: "Bootstrap" },
+      { name: "Framer Motion" },
+    ],
+    image: "/assets/work/movie-app.png",
+    live: "",
+    github: "https://github.com/MahmoudFawzyHelmy/Movie-App-React-master",
+  },
 ];
 
 export default projects;
